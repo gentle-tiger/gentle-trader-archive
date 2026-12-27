@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+body {
+  margin: 0;
+  background-color: #0f1117;
+  color: #e4e4e7;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #1a1b23;
+}
+::-webkit-scrollbar-thumb {
+  background: #3f3f46;
+  border-radius: 3px;
+}
+
+/* Wide scrollbar for thread containers */
+.scrollbar-wide::-webkit-scrollbar {
+  width: 18px;
+}
+.scrollbar-wide::-webkit-scrollbar-track {
+  background: #1a1b23;
+  border-radius: 9px;
+}
+.scrollbar-wide::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #6366f1, #8b5cf6, #a78bfa);
+  border-radius: 9px;
+  border: 4px solid #1a1b23;
+}
+.scrollbar-wide::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #818cf8, #a78bfa, #c4b5fd);
+}
+.scrollbar-wide {
+  scrollbar-width: auto;
+  scrollbar-color: #8b5cf6 #1a1b23;
+}
+
+/* Reset child scrollbars inside wide container back to default thin style */
+.scrollbar-wide .scrollbar-thin::-webkit-scrollbar {
+  width: 6px;
+}
+.scrollbar-wide .scrollbar-thin::-webkit-scrollbar-track {
+  background: #1a1b23;
+  border-radius: 3px;
+}
+.scrollbar-wide .scrollbar-thin::-webkit-scrollbar-thumb {
+  background: #3f3f46;
+  border-radius: 3px;
+  border: none;
+}
+.scrollbar-wide .scrollbar-thin::-webkit-scrollbar-thumb:hover {
+  background: #52525b;
+}
+.scrollbar-wide .scrollbar-thin {
+  scrollbar-width: thin;
+  scrollbar-color: #3f3f46 #1a1b23;
+}
